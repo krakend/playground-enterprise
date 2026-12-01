@@ -1,4 +1,4 @@
-![KrakenD Enterprise Playground logo](logo.png)
+<p align="center"><img src="assets/banner.png" alt="KrakenD Enterprise Playground: APIs and AI traffic, one gateway, end to end" width="100%" /></p>
 
 # KrakenD Enterprise Playground
 
@@ -26,7 +26,7 @@ Clone this repository:
 
 ## Demo video
 Click to play on Youtube (with subtitles)
-<a href="https://youtu.be/VtXXZRO84t8"><img src="https://i.ytimg.com/vi/VtXXZRO84t8/maxresdefault.jpg" width="600" heigth="600"></a>
+<a href="https://youtu.be/VtXXZRO84t8"><img src="https://i.ytimg.com/vi/VtXXZRO84t8/maxresdefault.jpg" width="600"></a>
 
 ## Services
 The docker-compose.yml includes the following services:
